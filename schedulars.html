@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Schedulars</title>
+    </head>
+    <body>
+        <script>
+            let count =0;
+           let id = setInterval(()=>{
+                count++;
+                
+                console.log(count);
+                if(count == 2)
+                clearTimeout(id2);
+
+                if(count === 10){
+                    let mes = prompt("enter stop to stop the counter");
+                    if(mes === "stop"){
+                        clearInterval(id);
+                        console.log("counter stopped");
+
+                    }
+                }
+            },1000);
+
+            setTimeout(()=>{
+                    console.log("Good Afternoon");
+                },3000);
+
+        </script>
+    </body>
+</html>

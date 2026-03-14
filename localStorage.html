@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta neme="viewport" content="width=device-width, initial-scale=1">
+        <title>storage</title>
+    </head>
+    <body>
+        <script>
+            localStorage.setItem("name","varshitha");
+            localStorage.setItem("id" ,JSON.stringify(8917));
+            localStorage.setItem("city","hyd");
+            let products = ["Mobile" ,"TV", "Headphones"];
+            localStorage.setItem("product-list" ,JSON.stringify(products));
+            let student = {
+                name: "varshitha",
+                rollno: 400,
+                percentage: 89.90,
+            };
+            localStorage.setItem("student-object", JSON.stringify(student));
+            console.log(localStorage.getItem("name"));
+            console.log(JSON.parse(localStorage.getItem("id")));
+            console.log(JSON.parse(localStorage.getItem("product-list")));
+            console.log(JSON.parse(localStorage.getItem("student-object")));
+
+            // removeItem
+            localStorage.removeItem("name");
+            localStorage.removeItem("id");
+            localStorage.removeItem("product-list");
+            
+        </script>
+    </body>
+</html>

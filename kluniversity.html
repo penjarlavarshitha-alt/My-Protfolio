@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KLH University</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #6a7bd1, #7b5ab5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+}
+
+.header {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    
+}
+
+.card h2 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 14px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+button {
+    background: linear-gradient(135deg, #ff7aa2, #ff5c8a);
+    border: none;
+    padding: 10px 22px;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>Welcome to KLH University - Excellence in Education</h1>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h2>Computer Science</h2>
+                <p>Unlock your potential in the world of technology and innovation at KLH University.</p>
+                <button>Learn More</button>
+            </div>
+
+            <div class="card">
+                <h2>Engineering</h2>
+                <p>Build the future with our world-class engineering programs at KLH University.</p>
+                <button>Learn More</button>
+            </div>
+
+            <div class="card">
+                <h2>Business Studies</h2>
+                <p>Master the art of business and leadership at KLH University.</p>
+                <button>Learn More</button>
+            </div>
+
+            <div class="card">
+                <h2>Medicine</h2>
+                <p>Pursue a rewarding career in healthcare with KLH University's medical programs.</p>
+                <button>Learn More</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

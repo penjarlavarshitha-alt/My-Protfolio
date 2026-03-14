@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Document</title>
+        <style>
+            body {
+    margin: 0;
+    font-family:"SEGOE UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color:rgba(111, 96, 191);
+    min-width: 100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.container {
+    width:90%;
+    max-width:1100px;
+}
+.header{
+    color: white;
+    border-radius:20px;
+    padding:25px;
+    font-style: Arial,sans-serif;
+    font-size:30px;
+    font-weight:bold;
+    margin-bottom:100px;
+    text-align:center;
+}
+.cards {
+    display :grid;
+     grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+.card {
+    background-color:white;
+    text-align:center;
+    border-radius:18px;
+        box-shadow: 0 8px 20px rgba(0,0, 0, 0.15);
+        padding:15px;
+}
+.card h3 {
+    color:rgb(15, 128, 185);
+    border-bottom:2px solid blueviolet;
+    padding-bottom:30px;
+    margin-top:0;
+}
+.formula{
+     background-color: #f3f5ff;
+            padding: 10px;
+            border-left: 4px solid #5a5ad1;
+            margin-top: 10px;
+            font-family: monospace;
+            font-weight:bold;
+}
+footer{
+    color: white;
+    font-size:15px;
+    padding:60px;
+    text-align:center;
+}
+        </style>
+    </head>
+    <body>
+        <div class="container">
+        <div class="header">
+            Temperature and weight Conversion
+        </div>
+        <div class="cards">
+        <div class="card">
+            <h3> Celsius to Farenheit Conversion</h3>
+            <p> the formula to convert celsius to fahrenheit is:</p>
+            <div class="formula"> F = (C * 9/5) + 32 </div>
+            </div>
+            <div class = "card"> 
+                <h3> Farenheit to Celsius Conversion</h3>
+                <p> the formula to convert fahrenheit to celsius is:</p>
+                <div class="formula"> C = (F - 32) * 5/9 </div>
+            </div>
+            
+            <div class = "card"> 
+                <h3> Kilograms to pounds Conversion</h3>
+                <p> the formaula to convert Kilograms to pounds is:</p>
+                <div class="formula"> lbs = kg * 2.20462 </div>
+            </div>
+            <div class = "card"> 
+                <h3> Pounds to Kilograms Conversion</h3>
+                <p> the formaula to convert  Pounds to kilograms is:</p>
+                <div class="formula">kg = lbs / 2.20462</div>
+            </div>
+        </div>
+         <footer>
+                &copy;2026 
+        </footer>
+        </div>
+    </body>
+</html>

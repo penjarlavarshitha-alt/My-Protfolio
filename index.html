@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+<style>
+    body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #dae8f4;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px;
+    background-color: #f9f9f9;
+}
+
+/* Left side */
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: 2px solid #999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+    color: #555;
+}
+
+.name {
+    font-size: 25px;
+    font-weight: bolder;
+}
+
+.role {
+    font-size: 20px;
+    font-weight: bold;
+    color: #777;
+}
+
+/* Top & Bottom Lines */
+.top-line,
+.bottom-line {
+    width: 100%;
+    height: 6px;
+    background-color: rgb(127, 126, 126);
+}
+
+/* Right side */
+.nav-right a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 90px;
+    font-size: 20px;
+    font-weight: bold;
+    display: inline-block;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.nav-right a:hover {
+    color: #000;
+    transform: translateY(-6px);
+}
+
+/* About Section */
+.about-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+/* Circle Image */
+.about-image img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #333;
+    margin-top: 30px;
+    margin-left: 12px;
+}
+
+/* Text */
+.about-content {
+    margin-top: 170px;
+}
+
+.about-text {
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+/* Bottom Text */
+.bottom-text {
+    text-align: center;
+    font-weight: normal;
+}
+
+/* Animation */
+section:target {
+    animation: fadeSlide 0.8s ease;
+}
+
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(80px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+#Education {
+    padding: 60px 80px;
+    background-color: #f9f9f9;
+}
+
+.edu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.edu-table th, .edu-table td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+
+.edu-table th {
+    background-color: lightblue;
+    font-weight: bold;
+}
+
+.edu-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Hover effect */
+.edu-table tr:hover {
+    background-color: #e6f2ff;
+}
+#skills {
+    padding: 60px 80px;   
+}
+/* Container */
+.skills-container {
+    display: flex;
+    justify-content: center;  
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+/* Skill pills */
+.skill {
+    background-color: #d9d9d9;
+    padding: 15px 30px;   
+    border-radius: 30px;  
+    font-size: 20px;      
+    font-weight: bold;    
+    transition: 0.3s;
+}
+/* Hover effect  */
+.skill:hover {
+    background-color: lightblue;
+    transform: translateY(-3px);
+}
+#Hobbies {
+    padding: 60px 80px;  
+}
+
+#contact {
+    padding: 60px 80px;
+    background-color: #f9f9f9;
+}
+
+#contact h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.contact-info {
+    flex: 1;
+    font-size: 16px;
+}
+
+.contact-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.contact-form button {
+    padding: 12px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #333;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Top Line -->
+<div class="top-line"></div>
+
+<div class="navbar">
+
+    <div class="nav-left">
+        <div class="logo">*</div>
+        <div>
+            <div class="name">Varshitha Reddy</div>
+            <div class="role">Student</div>
+        </div>
+    </div>
+
+    <div class="nav-right">
+        <a href="#About"><u>About</u></a>
+        <a href="#Education"><u>Education</u></a>
+        <a href="#skills"><u>Technical Skills</u></a>
+        <a href="project.html" target="_blank"><u>Projects</u></a>
+        <a href="#Hobbies"><u>Hobbies</u></a>
+        <a href="#contact"><u>Contact</u></a>
+    </div>
+
+</div>
+
+<!-- Bottom Line -->
+<div class="bottom-line"></div>
+
+<section id="About">
+    <div class="about-container">
+
+        <div class="about-image">
+            <img src="w.jpeg" alt="Varshitha">
+        </div>
+
+        <div class="about-content">
+            <h2>About Me</h2>
+            <p class="about-text">
+                I'm Varshitha Reddy, I am a passionate student and detail-oriented developer with a strong interest
+                <br>in building responsive and user-friendly web applications. I enjoy turning ideas into<br> 
+                real-world solutions and continuously improving my skills in modern web technologies.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="Education">
+    <h2>Education</h2>
+
+    <table class="edu-table">
+        <tr>
+            <th>Qualification</th>
+            <th>Institution</th>
+            <th>Year</th>
+            <th>Score</th>
+        </tr>
+
+        <tr>
+            <td>B.Tech (CSE)</td>
+            <td>KL University, Hyderabad</td>
+            <td>2026 – Present</td>
+            <td>9.2 CGPA</td>
+        </tr>
+
+        <tr>
+            <td>Intermediate (12th)</td>
+            <td>Accompish Academy</td>
+            <td>2023 – 2025 </td>
+            <td>85%</td>
+        </tr>
+
+        <tr>
+            <td>ISCE (10th)</td>
+            <td>Sujatha School</td>
+            <td>2023</td>
+            <td>80%</td>
+        </tr>
+    </table>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+        <a href="html-projects.html" target="_blank"><span class="skill">HTML</span></a>
+        <a href="css-projects.html" target="_blank"><span class="skill">CSS</span></a>
+        <a href="js-projects.html" target="_blank"><span class="skill">JavaScript</span></a>
+        <a href="project.html" target="_blank"><span class="skill">Java</span></a>
+    </div>
+</section>
+
+<section id="Hobbies">
+    <h2>Hobbies</h2>
+    <p> Books</p>
+    <p>Playing video games</p>
+    <p>Watching movies</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <div class="contact-container">
+        
+        <div class="contact-info">
+            <p><strong>Name:</strong> Varshitha Reddy</p>
+            <p><strong>Email:</strong> varshitha@email.com</p>
+            <p><strong>Phone:</strong> +91 9876543210</p>
+            <p><strong>Location:</strong> Hyderabad, India</p>
+        </div>
+
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+
+    </div>
+</section>
+
+</body>
+</html>

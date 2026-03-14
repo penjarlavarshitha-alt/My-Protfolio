@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Passport Application</title>
+        <style>
+            form{
+    margin: auto;
+    width: 800px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 25px;
+    align-items: center;
+}
+h2{
+    text-align: center;
+    color: rgb(80, 52, 164);
+}
+body{
+    font-weight: bold;
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px;
+}
+input, select, textarea{
+    width: 100%;
+    padding: 10px;
+    margin: 15px;
+}
+label{
+    font-weight: bold;
+}
+legend{
+    color: rgb(86, 86, 228);
+}
+button{
+    padding: 10px;
+    margin: 10px;
+    background-color: rgb(80, 52, 164);
+    border-radius: 10px;
+    color: white;
+    width: 100px;
+    font-size: 20px;
+}
+button:hover{
+    background-color: rgb(80, 52, 164);
+}
+input[type=radio],
+        input[type=checkbox] {
+            width: auto;
+        } 
+        </style>
+    </head>
+    <body>
+        <form>
+            <h2>Passport Application Form</h2>
+            <fieldset>
+            <legend>Personal Details</legend>
+
+            <label>Full Name</label>
+            <input type="text" autofocus placeholder="Enter your full name" required>
+
+            <label>Date of Birth</label>
+            <input type="date" required>
+
+            <label>Gender</label>
+            <input type="radio" name="gender">Male
+            <input type="radio" name="gender">female
+            <input type="radio" name="gender">other
+
+            <label><br>Marital Status</label>
+            <select required>
+                <option value=" "> select</option>
+                <option>Married</option>
+                <option>Unmarried (Single)</option>
+                <option>Divorced</option>
+            </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Contact Details</legend>
+
+                <label>email</label>
+                <input type="email" placeholder="enteremail" required>
+
+                <label>Mobile Number</label>
+                <input type="tel" pattern="[0-9]{10}" placeholder="enter 10-digit number" required>
+
+                <label>Address</label>
+                <textarea rows="5"></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>Passport Details</legend>
+
+                <label>Type of Application</label>
+                <input type="radio" name="deatails">New Passport
+                <input type="radio" name="details">Reissue
+
+                <label>Passport Booklet Type</label>
+                <input type="checkbox" name="pages">36 pages
+                <input type="checkbox" name="pages">60 pages
+
+                <label>Upload Proof</label>
+                <input type="file">
+            </fieldset>
+
+            <fieldset>
+                <legend>Declaration</legend>
+
+                <input type="checkbox"> I hereby declare that the information given is true.
+            </fieldset>
+
+            <button>Submit</button>
+            <button>Clear</button>
+        </form>
+    </body>
+</html>

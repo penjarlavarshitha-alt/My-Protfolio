@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="'UTF-8">
+        <meta name="veiwport" content="width=device-width , intial-scale-1">
+        <title> counter</title>
+        <style>
+            body {
+                background:linear-gradient(to top, rgb(142, 210, 252), rgb(101, 236, 17)  );
+                margin: 0;
+                text-align:center;
+                font-family:Verdana, Geneva, Tahoma, sans-serif;
+                font-weight:bold;
+                height: 100vh;
+                font-size: 35px;
+                color: rgb(1, 10, 1);
+            }
+            label {
+                font-size: 80px;
+                padding: 10px;
+                margin:5px;
+            }
+            button {
+                border-radius:10px;
+                width: 100px;
+                height: 50px;
+                padding:10px;
+                margin:10px;
+                font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                font-weight: bold;
+                color:maroon;
+                font-size:20px;
+                background-color: lightblue;
+                text-align:center;
+                transition: all 0.3s ease;
+            }
+            button:hover {
+                transform: scale(1.2);
+                box-shadow: 2px 2px 2px gray;
+                background-color: rgb(33, 216, 236);
+            }
+        </style>
+    </head>
+    <body>
+        <h1> Counter</h1>
+        <label id="number">0</label>
+        <div>
+            <button id="raise"> Raise</button>
+             <button id="clear">clear </button>
+              <button id="down"> Down</button>
+              <p id="message"></p>
+        </div>
+        <script>
+            const labelValue = document.getElementById("number");
+            const raiseBtn = document.getElementById("raise");
+            const clearBtn = document.getElementById("clear");
+            const downBtn = document.getElementById("down");
+            const message = ducument.getElementById("message");
+            let count = 0;
+            raiseBtn.onclick = function(){
+                count++;
+                labelValue.textContent = count;
+                message.textContent = "counter incrementation"
+            }
+            downBtn.onclick = function() {
+                count-- ;
+                labelValue.textContent = count;
+                message.textContent = "counter Decrementation"
+                }
+            clearBtn.onclick = function() {
+                count=0;
+                labelValue.textContent = count;
+                message.textContent = "counter Reset"
+            }
+        </script>
+    </body>
+</html>

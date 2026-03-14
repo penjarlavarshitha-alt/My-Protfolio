@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurant Menu</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+.title {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.menu-container {
+    width: 80%;
+    max-width: 900px;
+    margin: auto;
+}
+
+.menu-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    display: flex;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.menu-card img {
+    width: 140px;
+    height: 100px;
+    border-radius: 6px;
+    object-fit: cover;
+    margin-right: 15px;
+}
+
+.menu-details {
+    width: 100%;
+}
+
+.menu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-header h2 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.price {
+    font-weight: bold;
+}
+
+.menu-details p {
+    color: #555;
+    margin: 8px 0;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+.price-bottom {
+    font-weight: bold;
+    margin-top: 5px;
+    display: inline-block;
+}
+
+    </style>
+</head>
+<body>
+
+    <h1 class="title">Restaurant Menu</h1>
+
+    <div class="menu-container">
+
+        <div class="menu-card">
+            <img src="veg briyani.jpg" alt="Veg Biryani">
+            <div class="menu-details">
+                <div class="menu-header">
+                    <h2>Veg Biryani</h2>
+                    <span class="price">₹180</span>
+                </div>
+                <p>Delicious rice cooked with vegetables and spices.</p>
+                <hr>
+                <span class="price-bottom">₹180</span>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="paneer butter masala.jpg" alt="Paneer Butter Masala">
+            <div class="menu-details">
+                <div class="menu-header">
+                    <h2>Paneer Butter Masala</h2>
+                    <span class="price">₹220</span>
+                </div>
+                <p>Soft paneer cubes in creamy tomato gravy.</p>
+                <hr>
+                <span class="price-bottom">₹220</span>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="dosa.jpg" alt="Masala Dosa">
+            <div class="menu-details">
+                <div class="menu-header">
+                    <h2>Masala Dosa</h2>
+                    <span class="price">₹120</span>
+                </div>
+                <p>Crispy dosa filled with spicy potato masala.</p>
+                <hr>
+                <span class="price-bottom">₹120</span>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
